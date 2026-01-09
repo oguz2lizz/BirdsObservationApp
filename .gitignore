@@ -56,3 +56,8 @@ packages/
 .idea/
 .vscode/
 
+# Firebase secrets
+firebase-key.json.json
+kusgozlemapp-firebase-adminsdk-*.json
+
+
