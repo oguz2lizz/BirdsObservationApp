@@ -39,3 +39,20 @@
 
 # debug information files
 *.dwo
+
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# NuGet
+packages/
+
+# Rider / VSCode vs
+.idea/
+.vscode/
+
